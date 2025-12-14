@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Smart Digital Temperature Display Coffee Mug - Keep your beverages at the perfect temperature with LED display, stainless steel interior, and leak-proof design.">
+    <title>☕ Smart Digital Temperature Display Coffee Mug | PKR 2,499</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Override styles for single page view */
+        html,
+        body {
+            height: 100%;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-card {
+            max-height: 90vh;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            width: 90%;
+        }
+
+        .product-image-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-details-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 1rem 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .feature-card {
+            padding: 0.75rem;
+        }
+
+        .feature-title {
+            font-size: 0.9rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature-description {
+            font-size: 0.8rem;
+        }
+
+        .info-section {
+            display: none;
+            /* Hide additional info to save space */
+        }
+
+        .product-name {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .action-section {
+            margin: 1rem 0;
+        }
+
+        .trust-section {
+            margin-top: 1rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .product-card {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                max-height: 95vh;
+                overflow-y: auto;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+            }
+
+            .product-name {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (max-height: 600px) {
+            .product-card {
+                max-height: 95vh;
+                overflow-y: auto;
+            }
+
+            .feature-card {
+                padding: 0.5rem;
+            }
+
+            .features-section {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Animated Background Elements -->
+        <div class="bg-decoration">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+
+        <!-- Main Product Card -->
+        <div class="product-card">
+            <!-- Product Image Section -->
+            <div class="product-image-section">
+                <div class="image-wrapper">
+                    <div class="badge-new">NEW</div>
+                    <div class="badge-hot">🔥 HOT</div>
+                    <img src="Coffee mug.jpeg" alt="Smart Digital Temperature Display Coffee Mug" class="product-image"
+                        id="productImage">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+
+            <!-- Product Details Section -->
+            <div class="product-details-section">
+                <div class="product-header">
+                    <h1 class="product-name">
+                         Smart Digital Temperature Display Coffee Mug
+                    </h1>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-count">(4.9/5 - 2,847 reviews)</span>
+                    </div>
+                </div>
+
+                <div class="price-section">
+                    <div class="price-wrapper">
+                        <span class="price-label">Special Price</span>
+                        <div class="price-main">
+                            <span class="currency">PKR</span>
+                            <span class="amount">2,499</span>
+                        </div>
+                        <div class="price-original">
+                            <span class="original-price">PKR 4,999</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                    </div>
+                    <div class="stock-info">
+                        <span class="stock-indicator"></span>
+                        <span class="stock-text">In Stock - Limited Quantity</span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-section">
+                    <button class="btn btn-primary" id="buyNowBtn">
+                        <span class="btn-text">Buy Now</span>
+                        <span class="btn-shimmer"></span>
+                    </button>
+
+                    <a href="https://wa.me/923001234567?text=Hi!%20I'm%20interested%20in%20the%20Smart%20Digital%20Temperature%20Display%20Coffee%20Mug"
+                        class="btn btn-whatsapp" target="_blank" rel="noopener" id="whatsappBtn">
+                        <span class="btn-text">WhatsApp Us</span>
+                        <span class="btn-shimmer"></span>
+                    </a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="trust-section">
+                    <div class="trust-badge">
+                        <span class="trust-text">Free Delivery</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="trust-text">7-Day Returns</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="trust-text">Secure Payment</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
